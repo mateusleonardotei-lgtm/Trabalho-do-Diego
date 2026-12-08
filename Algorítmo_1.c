@@ -3,7 +3,7 @@
 #include<stdio.h>
 #include<stdlib.h>
 
-//variáveis universais
+//variáveis universais  
 int estados[381], conexoes[381][381];
 char nomes[381][100];
 
